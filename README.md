@@ -46,14 +46,6 @@ All portfolio content lives in a single data file:
 src/data/portfolio.ts
 ```
 
-Update this file to change:
-- Personal info, contact links, and bio
-- Skills and proficiency levels
-- Work experience and achievements
-- Projects (descriptions, tech stack, links)
-- Certifications and education
-
-Items marked **PLACEHOLDER** need your input (GitHub URL, project links, credential URLs, etc.).
 
 ## Project Structure
 
